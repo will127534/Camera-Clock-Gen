@@ -1,0 +1,14 @@
+.program xvs
+
+    pull block      
+    out y, 32       
+    mov x, y
+public entry_point:        
+    mov x, y
+waitXHS:     
+    wait 0 pin 0
+    wait 1 pin 0
+    set pins, 0 
+    jmp x-- waitXHS
+    set pins, 1
+    jmp entry_point

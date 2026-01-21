@@ -1,0 +1,11 @@
+.program xhs
+.side_set 1
+
+    pull block side 0
+    out y, 32  side 0
+public entry_point:
+    mov x, y  side 1 [15]
+    nop       side 1 [15]
+wait_loop:
+    jmp x-- wait_loop side 0
+    jmp entry_point side 0
